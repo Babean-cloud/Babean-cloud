@@ -1,22 +1,20 @@
-### Hi, I'm Babean 👋
+### hey, I'm Babean 👋
 
-I'm a **Master of Technology and Design (Robotics & Automation)** student at **SUTD, Singapore**.
-I like the place where a learned policy or an AI agent meets a real machine: getting it to work in simulation, then finding out what breaks on hardware.
+I mess around where code meets motors: simulated robots that learn to walk,
+real arms that (usually) grab the right thing, and AI agents that do stuff on their own.
 
-**Currently:** reimplementing PhoneBot's humanoid locomotion in MuJoCo MJX, and getting ready to build my first robot-use agent.
+🔧 **Currently** teaching a little smartphone-brained humanoid to survive being pushed (in simulation, for now).
+🤖 **Next** — giving an LLM agent a real robot arm and seeing what breaks.
+🎮 **Off hours** — Minecraft redstone, rhythm games, and drawing when I find the time.
 
-#### Projects
+#### Things I've built
 
-| Project | What it is | Result |
-|---|---|---|
-| [**phonebot-mjx-locomotion**](https://github.com/Babean-cloud/phonebot-mjx-locomotion) | Unofficial reimplementation of PhoneBot, a 13-DoF smartphone-brained humanoid: torque-aware servo model, mirror-symmetric PPO, push-recovery study | Falls under random pushes cut from **84% → 28%** (simulation) |
-| [**TheVaultJob-2026**](https://github.com/Babean-cloud/TheVaultJob-2026) | Camera-guided robot arm + two LQR line-following cars, built with a teammate in a timed robotics challenge | **2nd place**, SUTD The Vault Job 2026 · arm: **7/7** grasps after calibration · lap time **35.7 s → 20.34 s** |
-| [**IteratorPet**](https://github.com/Babean-cloud/IteratorPet) | A desktop AI agent (Rain World fan project): screen reading, memory, and a skill system users edit by chatting, with explicit privacy, budget and rollback guardrails | 4 releases in 4 days, 700+ tests |
+- [**phonebot-mjx-locomotion**](https://github.com/Babean-cloud/phonebot-mjx-locomotion) — PhoneBot humanoid locomotion rebuilt in MuJoCo MJX: torque-aware servo model + mirror-symmetric PPO. Push-recovery falls 84% → 28%.
+- [**TheVaultJob-2026**](https://github.com/Babean-cloud/TheVaultJob-2026) — camera-guided arm + two LQR line-following cars. Took 2nd place.
+- [**IteratorPet**](https://github.com/Babean-cloud/IteratorPet) — a Rain World iterator living on your desktop: reads the screen, remembers things, learns new habits when you ask.
 
-#### Toolbox
+#### Usually reaching for
 
-`Python` · `PyTorch` · `JAX / Brax` · `MuJoCo / MJX` · `ROS / ROS 2` · `OpenCV` · `kinematics & control (LQR, PD)` · `CAD & 3D printing` · `Git`
-
-#### Find me
+Python · JAX / Brax · MuJoCo · PyTorch · OpenCV · ROS 2 · a 3D printer
 
 [LinkedIn](https://www.linkedin.com/in/<your-handle>) · Singapore
