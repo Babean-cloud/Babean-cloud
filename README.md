@@ -1,4 +1,4 @@
-### Hi, I'm Kexiang 👋
+### Hi, I'm Babean 👋
 
 I'm a **Master of Technology and Design (Robotics & Automation)** student at **SUTD, Singapore**.
 I like the place where a learned policy or an AI agent meets a real machine: getting it to work in simulation, then finding out what breaks on hardware.
